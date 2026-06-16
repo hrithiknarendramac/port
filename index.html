@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hrithik Narendra | RPA Developer & Automation Engineer</title>
+    <meta name="description" content="Portfolio of Hrithik Narendra, a Senior RPA Developer and Automation Engineer with 4.5+ years of experience specializing in UiPath, Python, and AI integrations. Based in Bengaluru, India.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Glowing Mouse Cursor (Desktop Only) -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="custom-cursor-trail" id="custom-cursor-trail"></div>
+
+    <!-- Custom Animated Flow Background -->
+    <canvas id="flow-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>HN<span class="logo-accent"> /&gt;</span>
+            </a>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#art" class="nav-link">Art Gallery</a>
+                <a href="#contact" class="nav-link contact-btn">Hire Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <div class="badge-container">
+                        <span class="work-badge"><span class="pulse-dot"></span>Available for Opportunities</span>
+                    </div>
+                    <h1 class="hero-title">Hrithik Narendra</h1>
+                    <h2 class="hero-subtitle">
+                        <span class="static-txt">I am a </span>
+                        <span id="typed-text"></span><span class="cursor-pipe">|</span>
+                    </h2>
+                    <p class="hero-tagline">"I automate the boring so humans can do the brilliant."</p>
+                    <p class="hero-desc">Bridging the gap between rigid enterprise processes and intelligent systems with 4.5+ years of engineering robust automations in Bengaluru, India.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary pulse-btn">Let's Connect <i class="fa-solid fa-comments"></i></a>
+                        <a href="#" class="btn btn-secondary" id="download-resume-btn"><i class="fa-solid fa-file-arrow-down"></i> Resume</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll to About Section">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <h2 class="section-title fade-in"><span class="title-number">01.</span> About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text fade-in-left">
+                        <p>Hello! I'm Hrithik, a passionate <strong>RPA Developer and Automation Engineer</strong> based in Bengaluru, the silicon valley of India. I specialize in designing, developing, and deploying enterprise-grade software robots that streamline workflows, save thousands of hours, and eliminate human error.</p>
+                        
+                        <p>With <strong>4.5 years of professional experience</strong> (most recently at <strong>Valenta AI</strong>), my primary toolkit is built around the <strong>UiPath Ecosystem</strong>—including RE-Framework, Document Understanding, AI Center, and Orchestrator. I have a proven track record of automating complex Finance & Accounting (F&A) systems using tools like Xero, MYOB, and Karbon, and integrating with government portals like the ATO.</p>
+                        
+                        <p>As the automation landscape evolves, I am expanding my skills into <strong>Python-based automation</strong> and integrating <strong>Large Language Models (LLMs)</strong> to build next-generation cognitive agents. </p>
+                        
+                        <p class="highlight-box">
+                            <i class="fa-solid fa-palette highlight-icon"></i>
+                            <span>Outside of coding and designing logical workflows, I express my creativity as a <strong>sketch artist and painter</strong>. This dual passion allows me to approach technical problem-solving with an engineer's precision and an artist's imagination.</span>
+                        </p>
+                    </div>
+                    
+                    <div class="about-visual fade-in-right">
+                        <div class="terminal-card">
+                            <div class="terminal-header">
+                                <span class="terminal-dot red"></span>
+                                <span class="terminal-dot yellow"></span>
+                                <span class="terminal-dot green"></span>
+                                <span class="terminal-title">developer.json</span>
+                            </div>
+                            <div class="terminal-body">
+                                <pre><code>{
+  <span class="json-key">"name"</span>: <span class="json-val">"Hrithik Narendra"</span>,
+  <span class="json-key">"role"</span>: <span class="json-val">"RPA & Automation Engineer"</span>,
+  <span class="json-key">"location"</span>: <span class="json-val">"Bengaluru, India"</span>,
+  <span class="json-key">"experience"</span>: <span class="json-val">"4.5 Years"</span>,
+  <span class="json-key">"core_focus"</span>: [
+    <span class="json-val">"UiPath RE-Framework"</span>,
+    <span class="json-val">"Intelligent Document Processing"</span>,
+    <span class="json-val">"Python & API Automations"</span>
+  ],
+  <span class="json-key">"creative_outlets"</span>: [
+    <span class="json-val">"Graphite Sketching"</span>,
+    <span class="json-val">"Watercolor Painting"</span>
+  ],
+  <span class="json-key">"status"</span>: <span class="json-val">"Open to exciting roles"</span>
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <h2 class="section-title fade-in"><span class="title-number">02.</span> Technical Arsenal</h2>
+                <p class="section-subtitle fade-in">A curated list of technologies, frameworks, and business tools I leverage to build robust automation flows. <strong>Click any tag to inspect usage details.</strong></p>
+                
+                <div class="skills-grid">
+                    <!-- Category 1 -->
+                    <div class="skill-category fade-in-up">
+                        <div class="category-header">
+                            <i class="fa-solid fa-robot category-icon"></i>
+                            <h3>RPA & UiPath Core</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-tag" data-years="4.5" data-details="Primary IDE used to design complex workflow algorithms and package custom NuGet automation libraries.">UiPath Studio</span></li>
+                            <li><span class="skill-tag" data-years="4.5" data-details="Industry-standard state machine architecture utilized to deploy transactional, high-volume automated processes.">RE-Framework</span></li>
+                            <li><span class="skill-tag" data-years="3.0" data-details="Intelligent processing engine configured for OCR extraction on invoice receipts and semi-structured documents.">Document Understanding</span></li>
+                            <li><span class="skill-tag" data-years="2.5" data-details="Integrated cognitive ML models (e.g. classification, invoice extractors) and scheduled model retraining pipelines.">AI Center</span></li>
+                            <li><span class="skill-tag" data-years="4.5" data-details="Command center for provisioning cloud assets, queue items, schedules, trigger parameters, and SLA monitoring.">UiPath Orchestrator</span></li>
+                            <li><span class="skill-tag" data-years="3.0" data-details="Designed human-in-the-loop task forms for visual validation and exception approval on invoice values.">Action Center</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Category 2 -->
+                    <div class="skill-category fade-in-up" style="animation-delay: 0.1s;">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code category-icon"></i>
+                            <h3>Languages & APIs</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-tag" data-years="2.0" data-details="Leveraged for custom pre-processing scripts, Selenium web scraping, and Pandas data manipulations.">Python</span></li>
+                            <li><span class="skill-tag" data-years="4.0" data-details="Coded macro automation libraries inside Excel spreadsheets to sanitize batch files before bot digestion.">VBA / Macros</span></li>
+                            <li><span class="skill-tag" data-years="4.5" data-details="Core syntax format for RESTful API payloads, Orchestrator queue payloads, and local configurations.">JSON & XML</span></li>
+                            <li><span class="skill-tag" data-years="3.5" data-details="Interfaced with standard system web services using custom HTTP requests to fetch transactional states.">RESTful APIs</span></li>
+                            <li><span class="skill-tag" data-years="3.0" data-details="Written complex queries to retrieve transaction queues and log automation audit details.">SQL Database</span></li>
+                            <li><span class="skill-tag" data-years="2.0" data-details="Built layout forms for email dispatches and visual alert grids for support staff.">HTML & CSS</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Category 3 -->
+                    <div class="skill-category fade-in-up" style="animation-delay: 0.2s;">
+                        <div class="category-header">
+                            <i class="fa-solid fa-calculator category-icon"></i>
+                            <h3>F&A & Business Tools</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-tag" data-years="3.5" data-details="Automated customer registration, bank syncs, invoice uploads, and reconciliation states.">Xero Accounting</span></li>
+                            <li><span class="skill-tag" data-years="3.0" data-details="Synced client ledgers, general journals, and task codes using direct accounting API calls.">MYOB System</span></li>
+                            <li><span class="skill-tag" data-years="2.5" data-details="Synchronized task updates, employee schedules, and practice management pipelines.">Karbon</span></li>
+                            <li><span class="skill-tag" data-years="2.0" data-details="Automated portal logins, MFA checks, and retrieved compliance statement documentation.">ATO Portal</span></li>
+                            <li><span class="skill-tag" data-years="4.5" data-details="Implemented advanced VLOOKUPs, pivot data mapping, and formula cleanup scripts.">Excel Advanced</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Category 4 -->
+                    <div class="skill-category fade-in-up" style="animation-delay: 0.3s;">
+                        <div class="category-header">
+                            <i class="fa-solid fa-wand-magic-sparkles category-icon"></i>
+                            <h3>Custom Integrations</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-tag" data-years="2.0" data-details="Created interactive chatbots to alert engineers of execution blocks and bot statuses.">Telegram Bot</span></li>
+                            <li><span class="skill-tag" data-years="4.5" data-details="Implemented secure IMAP, POP3, and Outlook mail sync filters with trigger scripts.">Email Automations</span></li>
+                            <li><span class="skill-tag" data-years="4.0" data-details="Programmed SFTP script handlers for scheduling automated secure file transfers.">SFTP Transfer</span></li>
+                            <li><span class="skill-tag" data-years="2.0" data-details="Integrated LLM and OCR API nodes to categorize and translate incoming customer queries.">Cognitive AI</span></li>
+                            <li><span class="skill-tag" data-years="3.0" data-details="Managed code branches, resolved code conflicts, and updated production packages.">Git Version Control</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Projects Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <h2 class="section-title fade-in"><span class="title-number">03.</span> Experience & Projects</h2>
+                
+                <div class="experience-company fade-in">
+                    <span class="company-role">RPA Developer / Automation Engineer</span>
+                    <span class="company-name">@ Valenta AI</span>
+                    <span class="company-duration"><i class="fa-regular fa-calendar"></i> 4.5 Years Experience</span>
+                </div>
+
+                <!-- Projects Filter Bar -->
+                <div class="filter-container fade-in">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="uipath">UiPath Core</button>
+                    <button class="filter-btn" data-filter="python">Python / API</button>
+                    <button class="filter-btn" data-filter="finance">Finance Automation</button>
+                </div>
+
+                <div class="timeline">
+                    <!-- Project 1 -->
+                    <div class="timeline-item fade-in-up" data-category="uipath finance">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Intelligent Document Processing</div>
+                        <div class="timeline-content">
+                            <h3>End-to-End Invoice Automation</h3>
+                            <p class="timeline-tech">UiPath Document Understanding, AI Center, RE-Framework, Xero, MYOB</p>
+                            <p>Designed and deployed a resilient invoice processing pipeline that automated the ingestion, extraction, validation, and entry of financial invoices from multi-channel sources directly into accounting platforms.</p>
+                            <ul class="timeline-bullets">
+                                <li>Trained custom ML models in UiPath AI Center to achieve 92%+ data extraction accuracy on semi-structured invoice formats.</li>
+                                <li>Utilized RE-Framework's transaction handling to gracefully manage database locks and exceptions.</li>
+                                <li>Reduced manual data entry time by over 80%, accelerating cycle times for monthly close.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="timeline-item fade-in-up" data-category="uipath finance">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Government Portal Automations</div>
+                        <div class="timeline-content">
+                            <h3>ATO (Australian Taxation Office) Sync System</h3>
+                            <p class="timeline-tech">UiPath Studio, Custom API Integrations, MFA Handling, JSON</p>
+                            <p>Automated the secure retrieval and filing of tax documents from the ATO portal. Handled sensitive compliance-related workflows under strict data protection guardrails.</p>
+                            <ul class="timeline-bullets">
+                                <li>Implemented an automated token refresh and MFA challenge handling system for unattended runs.</li>
+                                <li>Created custom JSON parsers to structure tax statement data before pushing it to practice databases.</li>
+                                <li>Ensured 100% compliance with data privacy regulations by encrypting credentials and audit logs.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="timeline-item fade-in-up" data-category="python">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Custom Operations Enhancements</div>
+                        <div class="timeline-content">
+                            <h3>Telegram Monitoring Bot & Orchestrator Hook</h3>
+                            <p class="timeline-tech">Python, Telegram API, UiPath Orchestrator API, Webhooks</p>
+                            <p>Built a custom DevOps monitoring solution that keeps support engineers updated on bot health and system exceptions in real-time, eliminating the need to constantly poll Orchestrator dashboards.</p>
+                            <ul class="timeline-bullets">
+                                <li>Wrote a lightweight Python daemon that listens to UiPath Orchestrator webhooks.</li>
+                                <li>Programmed interactive Telegram buttons allowing authorized admins to trigger, stop, or query bot runs directly from chat.</li>
+                                <li>Decreased system downtime response by 50% through instant failure alerts and diagnostic logs.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="timeline-item fade-in-up" data-category="uipath python finance">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Practice Management Integrations</div>
+                        <div class="timeline-content">
+                            <h3>Karbon & MYOB Practice Sync</h3>
+                            <p class="timeline-tech">UiPath, REST APIs, XML, Excel VBA</p>
+                            <p>Automated the synchronization of customer accounts, billable tasks, and project statuses between Karbon (practice management) and MYOB (accounting platform).</p>
+                            <ul class="timeline-bullets">
+                                <li>Integrated REST APIs of both platforms to sync client details bi-directionally without duplicates.</li>
+                                <li>Built VBA-based pre-processing sheets for finance teams to inspect anomalies prior to automated sync runs.</li>
+                                <li>Saved accountants over 15 hours weekly during high-volume client onboarding periods.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Art Gallery Section -->
+        <section id="art" class="art-section section-padding">
+            <div class="container">
+                <h2 class="section-title fade-in"><span class="title-number">04.</span> Creative Outlets</h2>
+                <p class="section-subtitle fade-in">A glimpse into my creative side. I draw sketches and paintings that focus on precision, shading, and perspective.</p>
+                
+                <div class="art-grid">
+                    <!-- Art Card 1 -->
+                    <div class="art-card fade-in-up" data-src="assets/asta_black_clover.jpg">
+                        <div class="art-image-wrapper">
+                            <img src="assets/asta_black_clover.jpg" alt="Asta from Black Clover anime sketch by Hrithik Narendra" class="art-img" loading="lazy">
+                            <div class="art-overlay">
+                                <span class="view-art-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> View Drawing</span>
+                            </div>
+                        </div>
+                        <div class="art-info">
+                            <h4>Asta — Black Clover</h4>
+                            <p class="art-meta">Ink & Marker Sketch • Anime Art</p>
+                        </div>
+                    </div>
+
+                    <!-- Art Card 2 -->
+                    <div class="art-card fade-in-up" data-src="assets/indian_woman_sketch.jpg" style="animation-delay: 0.1s;">
+                        <div class="art-image-wrapper">
+                            <img src="assets/indian_woman_sketch.jpg" alt="Indian woman portrait sketch by Hrithik Narendra" class="art-img" loading="lazy">
+                            <div class="art-overlay">
+                                <span class="view-art-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> View Drawing</span>
+                            </div>
+                        </div>
+                        <div class="art-info">
+                            <h4>Desi Lady Portrait</h4>
+                            <p class="art-meta">Colored Pencil & Fine Ink • Portrait Art</p>
+                        </div>
+                    </div>
+
+                    <!-- Art Card 3 -->
+                    <div class="art-card fade-in-up" data-src="assets/endeavor_sketch.jpg" style="animation-delay: 0.2s;">
+                        <div class="art-image-wrapper">
+                            <img src="assets/endeavor_sketch.jpg" alt="Endeavor from My Hero Academia sketch by Hrithik Narendra" class="art-img" loading="lazy">
+                            <div class="art-overlay">
+                                <span class="view-art-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> View Drawing</span>
+                            </div>
+                        </div>
+                        <div class="art-info">
+                            <h4>Endeavor — Flame Hero</h4>
+                            <p class="art-meta">Red Ink Pen • Flame Detailing</p>
+                        </div>
+                    </div>
+
+                    <!-- Art Card 4 -->
+                    <div class="art-card fade-in-up" data-src="assets/shiva_painting.jpg" style="animation-delay: 0.3s;">
+                        <div class="art-image-wrapper">
+                            <img src="assets/shiva_painting.jpg" alt="Lord Shiva Nataraja painting by Hrithik Narendra" class="art-img" loading="lazy">
+                            <div class="art-overlay">
+                                <span class="view-art-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> View Drawing</span>
+                            </div>
+                        </div>
+                        <div class="art-info">
+                            <h4>Lord Shiva Nataraja</h4>
+                            <p class="art-meta">Color Pencil & Pen • Traditional Art</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="instagram-cta fade-in">
+                    <p>Want to see more of my artwork?</p>
+                    <a href="https://instagram.com/art_by_hrithik.narendra" target="_blank" rel="noopener noreferrer" class="insta-link">
+                        <i class="fa-brands fa-instagram insta-icon"></i> Follow @art_by_hrithik.narendra
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="contact-card fade-in">
+                    <div class="contact-left">
+                        <h2 class="contact-title">Let's build something brilliant together</h2>
+                        <p class="contact-text">I'm currently open to full-time opportunities, consulting roles, or freelance contract automation projects. If you want to automate your company's workflows, integrate APIs, or discuss custom software robots, reach out!</p>
+                        
+                        <div class="info-list">
+                            <div class="info-item">
+                                <i class="fa-solid fa-envelope info-icon"></i>
+                                <div>
+                                    <span class="info-label">Email Me</span>
+                                    <a href="mailto:hrithik.narendra@example.com" class="info-link">hrithik.narendra@example.com</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-location-dot info-icon"></i>
+                                <div>
+                                    <span class="info-label">Location</span>
+                                    <span class="info-value">Bengaluru, Karnataka, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/hrithik-narendra" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://instagram.com/art_by_hrithik.narendra" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram Art Profile">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="mailto:hrithik.narendra@example.com" class="social-icon" aria-label="Send Email">
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-right">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Hello Hrithik, I'd like to collaborate on an RPA automation project..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block pulse-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bottom">
+        <div class="container footer-container">
+            <p class="copyright">© 2026 Hrithik Narendra. All rights reserved.</p>
+            <p class="footer-motto">Built with precision & artistry in Bengaluru. <i class="fa-solid fa-code text-cyan"></i> meets <i class="fa-solid fa-palette text-violet"></i></p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Art Gallery Lightbox Modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-img" class="lightbox-img">
+            <div class="lightbox-caption">
+                <h4 id="lightbox-title"></h4>
+                <p id="lightbox-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
